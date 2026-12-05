@@ -1,0 +1,11 @@
+{
+  "_note": "Udemy course certificates. Newest first is applied automatically. Set show:false to hide without deleting. Links are not click-tested yet. Thumbnails: assets/certs/<certificate_id>.webp (640 px wide, WebP q72) made with tools/make_thumbs.py.",
+  "training": [
+    { "title": "Tableau Desktop for Data Analysis & Data Visualization", "provider": "Udemy · Maven Analytics", "date": "2026-11-06", "hours": 10.5, "certificate_id": "UC-d52f11d7-ae5d-459c-b8bd-8670a228298c", "show": true },
+    { "title": "The Practical BPMN 2.0 Master Class", "provider": "Udemy · Fabian Hinsenkamp, Sebastian Lesser", "date": "2024-09-10", "hours": 1.5, "certificate_id": "UC-6ab5990c-da13-4cdc-9d61-dc219dbfff0c", "show": false },
+    { "title": "Advanced SQL: MySQL Data Analysis & Business Intelligence", "provider": "Udemy · Maven Analytics", "date": "2022-08-07", "hours": 8, "certificate_id": "UC-21b7a371-7274-4cbd-80ff-4c2ea988e999", "show": true },
+    { "title": "Pentaho for ETL & Data Integration Masterclass 2022 – PDI 9", "provider": "Udemy · Start-Tech Academy", "date": "2022-08-07", "hours": 9.5, "certificate_id": "UC-b99d718d-ad2b-4501-9513-d0fa34e768c6", "show": true },
+    { "title": "SQL for Data Analysis: Beginner MySQL Business Intelligence", "provider": "Udemy · Maven Analytics", "date": "2021-07-30", "hours": 4.5, "certificate_id": "UC-5ba6aa4f-6b89-4276-932c-6abe5a565f48", "show": false },
+    { "title": "Microsoft Power BI – Up & Running With Power BI Desktop", "provider": "Udemy · Maven Analytics", "date": "2020-08-27", "hours": 11, "certificate_id": "UC-61a20036-e265-462d-b464-e25334be8bef", "show": true }
+  ]
+}

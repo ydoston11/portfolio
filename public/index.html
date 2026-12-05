@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doston Yusupov — Data Engineer, Regulatory &amp; AML Data</title>
+<meta name="description" content="I build the regulatory and compliance reports a bank submits, and I can prove the numbers are right.">
+<link rel="canonical" href="https://dostonyusupov.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dostonyusupov.com/">
+<meta property="og:title" content="Doston Yusupov — Data Engineer">
+<meta property="og:description" content="I build the regulatory and compliance reports a bank submits, and I can prove the numbers are right.">
+<meta name="theme-color" content="#f6f3ec">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Doston Yusupov","jobTitle":"DWH/BI Engineer","url":"https://dostonyusupov.com/","alumniOf":"Westminster International University in Tashkent","sameAs":["https://www.linkedin.com/in/doston-yusupov","https://github.com/ydoston11"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<div class="wrap">
+  <!-- ============ LEFT: hero (sticky on desktop) ============ -->
+  <header class="head">
+    <div>
+      <h1><a href="./">Doston Yusupov</a></h1>
+      <p class="role">Data engineer · regulatory &amp; compliance reports</p>
+      <p class="tagline">I build the regulatory and compliance reports a bank submits, and I can prove the numbers are right.</p>
+
+      <div class="actions">
+        <!-- Shown by main.js only if cv/Doston-Yusupov-CV.pdf exists -->
+        <a class="btn" id="cv-btn" href="cv/Doston-Yusupov-CV.pdf" hidden>Download CV</a>
+        <!-- Email is assembled in the browser; it never appears in the HTML -->
+        <a class="btn ghost js-email" href="#contact" data-u="dostonbekyusupov" data-d="gmail.com">Email</a>
+      </div>
+
+      <nav class="nav" aria-label="Sections">
+        <ul>
+          <li><a href="#about" class="active"><span class="line"></span><span class="label">About</span></a></li>
+          <li><a href="#experience"><span class="line"></span><span class="label">Experience</span></a></li>
+          <li><a href="#projects"><span class="line"></span><span class="label">Projects</span></a></li>
+          <li><a href="#certifications"><span class="line"></span><span class="label">Certifications</span></a></li>
+          <li><a href="#training"><span class="line"></span><span class="label">Training</span></a></li>
+          <li><a href="#contact"><span class="line"></span><span class="label">Contact</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <ul class="links">
+      <li><a href="https://www.linkedin.com/in/doston-yusupov" target="_blank" rel="noreferrer noopener me">LinkedIn</a></li>
+      <li><a href="https://github.com/ydoston11" target="_blank" rel="noreferrer noopener me">GitHub</a></li>
+    </ul>
+  </header>
+
+  <!-- ============ RIGHT ============ -->
+  <main id="content" class="main">
+
+    <section id="about" class="sec" aria-labelledby="h-about">
+      <div class="sec-h"><h2 id="h-about">About</h2></div>
+      <p>I started on the other side of the regulator's questions. From 2018 to 2021 I was an <strong>AML/CFT compliance officer</strong> — customer due diligence, transaction monitoring, and suspicious activity reports to the FIU.</p>
+      <p>Since 2021 I've built the <strong>warehouses, pipelines and reports</strong> behind a bank's regulatory and compliance figures. I know what the regulator will ask, and I build the data so every answer traces back to source.</p>
+      <p>MSc Business Intelligence &amp; Analytics with Distinction and BSc Economics with Finance, both from Westminster International University in Tashkent.</p>
+      <dl class="stack">
+        <div><dt>Data</dt><dd>Oracle 19c &amp; PL/SQL · dbt Core · Airflow · Python · Postgres · StarRocks · FastAPI</dd></div>
+        <div><dt>BI</dt><dd>Power BI · SSRS · Superset · Tableau (certified)</dd></div>
+        <div><dt>Compliance</dt><dd>Transaction monitoring · PEP/watchlist screening · KYC/DD · FATF classifications · central-bank reporting</dd></div>
+        <div><dt>Languages</dt><dd>Uzbek (native) · English (fluent) · Russian (proficient)</dd></div>
+      </dl>
+    </section>
+
+    <section id="experience" class="sec" aria-labelledby="h-exp">
+      <div class="sec-h"><h2 id="h-exp">Experience</h2></div>
+      <ol class="list">
+        <li class="card">
+          <p class="when">Apr 2024 — Present</p>
+          <div class="body">
+            <h3>DWH/BI Engineer · Kapital Bank</h3>
+            <p class="note">Dedicated to Kapital Bank via Uzum Technologies until Sep 2025; direct since.</p>
+            <ul class="bullets">
+              <li>Build central-bank (CBU) regulatory reports end to end: extraction, PL/SQL and SQL transformation, and reconciliation against source before submission.</li>
+              <li>Enrich payment data with AML risk flags (PEP, offshore jurisdiction, FATF grey/black list), joining FATF status point-in-time so historical transactions are scored against the list in force on their date.</li>
+              <li>Migrate reporting workloads from Oracle 19c to a columnar analytical warehouse, orchestrated in Airflow, with row- and aggregate-level validation between old and new outputs.</li>
+              <li>Model card and P2P transaction marts in dbt for AML monitoring and management reporting.</li>
+            </ul>
+            <ul class="tags"><li>Oracle 19c</li><li>PL/SQL</li><li>dbt</li><li>Airflow</li><li>SQL</li></ul>
+          </div>
+        </li>
+        <!-- VERIFY: the four descriptions below are drafts — replace with details from the CV -->
+        <li class="card">
+          <p class="when">Nov 2022 — Mar 2024</p>
+          <div class="body">
+            <h3>Business Analyst &amp; BI Developer · Hayotbank</h3>
+            <p>Built management and operational reports and dashboards for business units.</p>
+            <ul class="tags"><li>Power BI</li><li>SQL</li></ul>
+          </div>
+        </li>
+        <li class="card">
+          <p class="when">Oct 2021 — Nov 2022</p>
+          <div class="body">
+            <h3>DWH &amp; BI Developer · Anorbank</h3>
+            <p>ETL and reporting on the data warehouse of a newly launched digital bank.</p>
+            <ul class="tags"><li>Oracle</li><li>PL/SQL</li><li>ETL</li></ul>
+          </div>
+        </li>
+        <li class="card">
+          <p class="when">Feb 2021 — Sep 2021</p>
+          <div class="body">
+            <h3>DWH &amp; BI Developer · Uzbek Industrial and Construction Bank (SQB)</h3>
+            <p>ETL development and management and regulatory reporting on the data warehouse.</p>
+            <ul class="tags"><li>ETL</li><li>SQL</li></ul>
+          </div>
+        </li>
+        <li class="card">
+          <p class="when">Nov 2018 — Jan 2021</p>
+          <div class="body">
+            <h3>AML/CFT Compliance Officer · KDB Bank Uzbekistan</h3>
+            <p>Customer due diligence, transaction monitoring, and suspicious activity reports to the FIU; PEP and sanctions-list screening.</p>
+            <ul class="tags"><li>KYC/DD</li><li>Transaction monitoring</li><li>STR/FIU</li></ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="projects" class="sec" aria-labelledby="h-proj">
+      <div class="sec-h"><h2 id="h-proj">Projects</h2></div>
+      <p class="sec-intro">Method-level write-ups. No employer data; public code uses synthetic data only.</p>
+      <ul class="list">
+        <li class="card">
+          <p class="when">AML</p>
+          <div class="body">
+            <h3>FATF country-risk history (SCD2)</h3>
+            <p>A point-in-time FATF classification, so any past transaction is scored against the list in force on its date — not today's list.</p>
+            <ul class="tags"><li>dbt</li><li>SCD2</li><li>Oracle 19c</li><li>AML</li></ul>
+          </div>
+        </li>
+        <li class="card">
+          <p class="when">Migration</p>
+          <div class="body">
+            <h3>Regulatory report migration with built-in reconciliation</h3>
+            <p>Oracle to a columnar warehouse, with row- and aggregate-level checks between old and new outputs before cut-over.</p>
+            <ul class="tags"><li>Oracle 19c</li><li>Airflow</li><li>SQL</li><li>Reconciliation</li></ul>
+          </div>
+        </li>
+        <li class="card pending">
+          <p class="when">Open source</p>
+          <div class="body">
+            <!-- Repo is private: add the GitHub link only once it is public with a README -->
+            <h3>dbt project on synthetic banking data</h3>
+            <p>Staging → marts on synthetic central-bank-style data with dbt and DuckDB.</p>
+            <p class="badge">Repository coming soon</p>
+            <ul class="tags"><li>dbt</li><li>DuckDB</li><li>SQL</li></ul>
+          </div>
+        </li>
+        <li class="card">
+          <p class="when">Research</p>
+          <div class="body">
+            <h3>MSc research paper</h3>
+            <p>Research from my MSc in Business Intelligence &amp; Analytics.</p>
+            <!-- Not click-tested: turn into a link to https://doi.org/10.13140/RG.2.2.27886.08007 once verified -->
+            <p class="tech">DOI 10.13140/RG.2.2.27886.08007</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="certifications" class="sec" aria-labelledby="h-cert">
+      <div class="sec-h"><h2 id="h-cert">Certifications</h2></div>
+      <ul class="list">
+        <li class="card">
+          <p class="when">Nov 2026</p>
+          <div class="body">
+            <h3>Salesforce Certified Tableau Desktop Foundations</h3>
+            <p class="tech">Salesforce · Credential ID 8307551 · <span class="status done">Earned</span></p>
+            <!-- Add assets/certs/salesforce-tableau-desktop-foundations.webp (640 px, WebP q72); it shows automatically -->
+            <img class="cert-img" data-optional src="assets/certs/salesforce-tableau-desktop-foundations.webp" alt="Salesforce Certified Tableau Desktop Foundations certificate" width="640" height="476" loading="lazy" decoding="async">
+            <!-- Paste the verification URL into href (click-test it first); the link stays hidden while href is empty -->
+            <a class="c-link" data-optional-link href="" target="_blank" rel="noreferrer noopener" hidden>Verify credential ↗</a>
+          </div>
+        </li>
+        <li class="card pending">
+          <p class="when">Dec 2026</p>
+          <div class="body">
+            <h3>dbt Certified Developer</h3>
+            <p class="tech">dbt Labs</p>
+            <p class="badge">Exam scheduled</p>
+          </div>
+        </li>
+        <li class="card pending">
+          <p class="when">Next</p>
+          <div class="body">
+            <h3>Certified Anti-Money Laundering Specialist (CAMS)</h3>
+            <p class="tech">ACAMS</p>
+            <p class="badge">Planned</p>
+          </div>
+        </li>
+        <li class="card pending">
+          <p class="when">Next</p>
+          <div class="body">
+            <h3>AWS Certified Data Engineer – Associate</h3>
+            <p class="tech">Amazon Web Services</p>
+            <p class="badge">Planned</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="training" class="sec small" aria-labelledby="h-train">
+      <div class="sec-h"><h2 id="h-train">Training</h2></div>
+      <p class="sec-intro">Course certificates — separate from the professional certifications above.</p>
+      <!-- Rendered by main.js from data/training.json (newest first; show:false hides an entry).
+           "View certificate" links point to udemy.com/certificate/<id>/ and are NOT click-tested yet. -->
+      <ul class="courses" id="training-list" aria-live="polite"></ul>
+      <noscript><p class="tech">Course certificates are listed on <a class="inline" href="https://www.linkedin.com/in/doston-yusupov">LinkedIn</a>.</p></noscript>
+    </section>
+
+    <section id="contact" class="sec" aria-labelledby="h-contact">
+      <div class="sec-h"><h2 id="h-contact">Contact</h2></div>
+      <p>The quickest way to reach me is email.</p>
+      <p class="mail"><a class="js-email" href="#contact" data-u="dostonbekyusupov" data-d="gmail.com" data-show="1">Email me</a></p>
+      <noscript><p class="tech">Enable JavaScript to see the email address, or message me on LinkedIn.</p></noscript>
+    </section>
+
+    <footer class="foot">
+      <p>Plain HTML and CSS, set in <a class="inline" href="https://rsms.me/inter/" target="_blank" rel="noreferrer noopener">Inter</a>. Layout inspired by <a class="inline" href="https://brittanychiang.com" target="_blank" rel="noreferrer noopener">Brittany Chiang</a>. © <span id="year">2026</span> Doston Yusupov.</p>
+    </footer>
+  </main>
+</div>
+
+<script src="main.js" defer></script>
+</body>
+</html>
